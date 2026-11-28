@@ -9,4 +9,4 @@ Script en Python que consulta el ranking histórico **Billboard Hot 100** para u
 ## Uso rápido
 1. Instala las dependencias: `pip install requests beautifulsoup4 ytmusicapi`
 2. Configura tu sesión de YouTube Music (`browser.json`).
-3. Ejecuta `python main.py` e ingresa la fecha deseada.
+3. Ejecuta `python main.py` o `python billboard.py` e ingresa la fecha deseada.
