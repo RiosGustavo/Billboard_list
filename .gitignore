@@ -1,0 +1,12 @@
+browser.json
+.env
+.venv/
+__pycache__/
+*.pyc
+.idea/
+browser.json
+.env
+.venv/
+__pycache__/
+*.pyc
+.idea/
